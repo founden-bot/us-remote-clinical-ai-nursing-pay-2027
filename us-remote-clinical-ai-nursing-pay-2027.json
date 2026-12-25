@@ -1,0 +1,141 @@
+{
+  "dataset": "2027 US Remote Clinical AI Training Platforms & Pay Benchmarks for Nurses (RN, LPN, NP, CRNA)",
+  "publisher": "NursingJobs.Now",
+  "license": "CC BY 4.0",
+  "verified_date": "2026-12-25",
+  "interactive_hub_url": "https://nursingjobs.now/remote-clinical-ai-jobs?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027",
+  "mcp_endpoint": "https://nursingjobs.now/api/mcp",
+  "mcp_tool": "compare_clinical_ai_nursing_platforms",
+  "platforms": [
+    {
+      "platform": "micro1",
+      "slug": "micro1",
+      "model": "Async clinical AI network",
+      "posted_pay_band": "$60-$150/hr (project-based)",
+      "eligible_nursing_credentials": "RN, BSN, NP, APRN",
+      "work_type": "1099 Independent Contractor (Remote, Async)",
+      "clinical_focus": "Vetted async nursing review and rubric-authoring contracts open to licensed RNs and NPs",
+      "nursingjobs_profile_url": "https://nursingjobs.now/employers/micro1?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "platform": "AfterQuery",
+      "slug": "afterquery",
+      "model": "RN & NP reasoning evaluations",
+      "posted_pay_band": "$68-$103+/hr",
+      "eligible_nursing_credentials": "RN, BSN, NP, APRN",
+      "work_type": "1099 Independent Contractor (Remote, Async)",
+      "clinical_focus": "Frontier clinical reasoning traces and patient-safety evaluations for licensed RNs ($68/hr) and NPs ($103/hr)",
+      "nursingjobs_profile_url": "https://nursingjobs.now/employers/afterquery?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "platform": "Terac",
+      "slug": "terac",
+      "model": "US clinical study panel",
+      "posted_pay_band": "Up to $210/hr (specialty studies)",
+      "eligible_nursing_credentials": "RN, BSN, NP, CRNA",
+      "work_type": "1099 Independent Contractor (Remote Studies)",
+      "clinical_focus": "Paid clinical research interviews and specialty feedback panels for US-licensed NPs and RNs",
+      "nursingjobs_profile_url": "https://nursingjobs.now/employers/terac?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "platform": "Mercor",
+      "slug": "mercor",
+      "model": "RN, LPN & NP hourly AI contracts",
+      "posted_pay_band": "$68-$230/hr",
+      "eligible_nursing_credentials": "RN, LPN/LVN, NP, Nurse Leader",
+      "work_type": "1099 Independent Contractor (Remote, Hourly)",
+      "clinical_focus": "Hourly remote clinical AI evaluation, triage grading, and rubric work for RNs, LPNs, NPs, and nurse leaders",
+      "nursingjobs_profile_url": "https://nursingjobs.now/employers/mercor?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "platform": "IXO",
+      "slug": "ixo",
+      "model": "RN & NP AI evaluation contracts",
+      "posted_pay_band": "RN $71/hr; NP $84-$132/hr",
+      "eligible_nursing_credentials": "RN, NP",
+      "work_type": "1099 Independent Contractor (Remote, Async)",
+      "clinical_focus": "Remote medical case writing and clinical AI evaluation contracts for licensed RNs and US NPs",
+      "nursingjobs_profile_url": "https://nursingjobs.now/employers/ixo?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "platform": "Applied Work",
+      "slug": "appliedwork",
+      "model": "Weekly-paid NP/PA AI contracts",
+      "posted_pay_band": "Weekly contractor pay (10-25 hrs/wk)",
+      "eligible_nursing_credentials": "NP, APRN, PA, Mental Health",
+      "work_type": "1099 Independent Contractor (Weekly Pay)",
+      "clinical_focus": "Weekly-paid remote clinical AI communication and safety review contracts for licensed NPs and clinicians",
+      "nursingjobs_profile_url": "https://nursingjobs.now/employers/appliedwork?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "platform": "SuperAnnotate SME",
+      "slug": "superannotate",
+      "model": "Managed RN/NP QA track",
+      "posted_pay_band": "$35-$150/hr",
+      "eligible_nursing_credentials": "RN (Acute Care), NP",
+      "work_type": "1099 Independent Contractor (Remote, Managed)",
+      "clinical_focus": "Managed healthcare AI quality-assurance tracks for experienced acute-care RNs and NPs",
+      "nursingjobs_profile_url": "https://nursingjobs.now/employers/superannotate?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "platform": "Sovrano AI",
+      "slug": "sovrano-ai",
+      "model": "Medical safety review panel",
+      "posted_pay_band": "Up to $150/hr (clinical waitlist)",
+      "eligible_nursing_credentials": "RN, NP, CRNA (US/CA/EU/UK)",
+      "work_type": "1099 Independent Contractor (Remote, Async)",
+      "clinical_focus": "Remote medical safety auditing and clinical guideline evaluations for US, Canadian, and European clinicians",
+      "nursingjobs_profile_url": "https://nursingjobs.now/employers/sovrano-ai?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    }
+  ],
+  "credential_benchmarks": [
+    {
+      "credential": "Registered Nurse (RN / BSN)",
+      "soc_code": "29-1141",
+      "bls_oews_may_2025_median_hourly_usd": 46.9,
+      "clinical_ai_low_hourly_usd": 60,
+      "clinical_ai_mid_hourly_usd": 80,
+      "clinical_ai_high_hourly_usd": 110,
+      "monthly_gross_10hrs_wk_usd": 3466,
+      "monthly_net_after_25pct_1099_tax_usd": 2600,
+      "equivalent_12hr_overtime_shifts_per_month": 4.1,
+      "guide_url": "https://nursingjobs.now/2027/remote-clinical-ai-jobs-for-rns?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "credential": "Nurse Practitioner (NP / APRN)",
+      "soc_code": "29-1171",
+      "bls_oews_may_2025_median_hourly_usd": 63.61,
+      "clinical_ai_low_hourly_usd": 75,
+      "clinical_ai_mid_hourly_usd": 105,
+      "clinical_ai_high_hourly_usd": 150,
+      "monthly_gross_10hrs_wk_usd": 4550,
+      "monthly_net_after_25pct_1099_tax_usd": 3412,
+      "equivalent_12hr_overtime_shifts_per_month": 4.0,
+      "guide_url": "https://nursingjobs.now/2027/remote-clinical-ai-jobs-for-nps?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "credential": "CRNA / Nurse Anesthetist",
+      "soc_code": "29-1151",
+      "bls_oews_may_2025_median_hourly_usd": 113.75,
+      "clinical_ai_low_hourly_usd": 85,
+      "clinical_ai_mid_hourly_usd": 120,
+      "clinical_ai_high_hourly_usd": 165,
+      "monthly_gross_10hrs_wk_usd": 5200,
+      "monthly_net_after_25pct_1099_tax_usd": 3900,
+      "equivalent_12hr_overtime_shifts_per_month": 2.5,
+      "guide_url": "https://nursingjobs.now/remote-clinical-ai-jobs?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    },
+    {
+      "credential": "Licensed Practical Nurse (LPN / LVN)",
+      "soc_code": "29-2061",
+      "bls_oews_may_2025_median_hourly_usd": 30.96,
+      "clinical_ai_low_hourly_usd": 45,
+      "clinical_ai_mid_hourly_usd": 58,
+      "clinical_ai_high_hourly_usd": 75,
+      "monthly_gross_10hrs_wk_usd": 2513,
+      "monthly_net_after_25pct_1099_tax_usd": 1885,
+      "equivalent_12hr_overtime_shifts_per_month": 4.5,
+      "guide_url": "https://nursingjobs.now/2027/remote-clinical-ai-jobs-for-lpns?utm_source=github&utm_medium=dataset&utm_campaign=remote-clinical-ai-2027"
+    }
+  ]
+}
